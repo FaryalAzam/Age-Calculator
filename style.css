@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=El+Messiri:wght@400..700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    font-family: 'El Messiri', sans-serif;
+}
+
+body{
+    min-height: 100vh;
+    width: 100%;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: linear-gradient(120deg, #242132 0%, #746cfe 100%);
+    padding: 10px;
+}
+
+h1{
+    font-size: 3.5rem;
+    color: white;
+    text-transform: uppercase;
+}
+
+.container{
+    margin-top: 1rem;
+    height: 300px;
+    width: 500px;
+    background-color: #fff;
+    border: 3px solid #333;
+    border-radius: 15px;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    padding: 30px;
+}
+
+.label{
+    margin-top: 1rem;
+    font-weight: 700;
+    font-size: 2.2rem;
+    color: #444;
+}
+
+.input input{
+    padding: 7px;
+    border: 2px solid #333;
+    width: 65%;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 1rem;
+    margin-top: 0.8rem;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.input input:focus{
+    border-color: #007bff;
+}
+
+.btn button{
+    margin-top: 1.7rem;
+    padding: 10px 30px;
+    font-size: 1.2rem;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    color: white;
+    background-image: linear-gradient(120deg, #242132 0%, #746cfe 100%);
+}
+
+.btn button:hover{
+    background-color: #0056b3;
+}
+
+.result{
+    margin-top: 20px;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #333;
+}
